@@ -13,7 +13,7 @@ it, and stays open while you work.
 1. Choose the image in **Image** at the top left. Mask Lab starts from the image's current mask (if it has one of the
    same size), or from a black mask.
 2. Paint, draw shapes, select by brightness or color, and refine. Everything happens on a working copy: nothing changes
-   in PixInsight until you apply.
+   in the image until you apply.
 3. Press **Apply mask** at the bottom right. Mask Lab stays open, so you can keep editing and apply again.
 
 A mask is white where a process should act and black where the image is protected. Mask Lab shows it as a colored
