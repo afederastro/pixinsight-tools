@@ -65,7 +65,7 @@ To remove it, delete the `src/scripts/AfederAstro/AcquisitionCard` folder, then 
 Copyright © 2026 afeder (FederAstro). Acquisition Card is freeware: you may use it free of charge for any purpose,
 including commercial imaging work, change it for your own use, and share unchanged copies free of charge. You may
 not sell it, include it in anything sold, or distribute changed copies. It is provided as is, without warranty of
-any kind, and the author is not liable for any damage arising from its use. The official copy is in the FederAstro
+any kind, and the author is not liable for any damage arising from its use. The original copy is in the FederAstro
 repository, https://federastro.com/pixinsight/.
 
 ## Credits
