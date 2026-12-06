@@ -1,7 +1,7 @@
 # Touch Stretch
 
 Stretch an image by touching it: click a brightness and drag.
-Version 0.1.2 · Process ▸ FederAstro ▸ Touch Stretch · Windows (64-bit) and macOS (Apple silicon) · Free
+Version 0.1.3 · Process ▸ FederAstro ▸ Touch Stretch · Windows (64-bit) and macOS (Apple silicon) · Free
 
 ![Touch Stretch's split view](https://federastro.com/images/TouchStretch1.webp)
 
@@ -18,18 +18,18 @@ image inside it, and stays open while you work.
    more stages and apply again.
 
 Linear images are shown first with an automatic preview stretch, so you can see where to click; as soon as a stage does
-something, the window shows the real result. Nothing changes in PixInsight until you apply.
+something, the window shows the real result. Nothing changes in the image until you apply.
 
 ## Stretching by touch
 
 With the **Stretch** tool (`S`), press on the image: Touch Stretch reads the median brightness of a small area around
-the click (25 × 25 pixels of the full-size image). That brightness becomes the stage's *symmetry point*: the stretch is
+the click (25 × 25 pixels of the full-size image). That brightness becomes the stage's *target brightness*: the stretch is
 strongest there and weaker for brightness further away. It is not a local adjustment: every pixel of that brightness
 changes together, wherever it is.
 
 - **Drag up** to stretch, **drag down** to unstretch (the inverse curve, for example to hold back a bright core).
   Strength follows the drag; hold Shift for five times finer control.
-- **Drag sideways** while dragging to set the stage's *localized intensity*: right concentrates the stretch on the
+- **Drag sideways** while dragging to set the stage's *spread*: right concentrates the stretch on the
   clicked brightness, left spreads it out.
 - **Grab a stage's square** on the image to change it again.
 
@@ -38,10 +38,10 @@ A stage is centered on a brightness of the *original* image, so it stays anchore
 ## Stages and fine-tuning
 
 Stages run top to bottom, each on the result of the ones before. Select one in the list (or click its square) to
-fine-tune it: **Strength** (the stretch factor ln(D+1)), **Localized intensity** (b), **Symmetry point**, and
+fine-tune it: **Strength**, **Spread** (how widely the stretch spreads around its brightness), **Target brightness**, and
 **Protect shadows / highlights** (the curve becomes a straight line below or above those levels). **Hide**, **Remove**
 (or Delete / Backspace), the arrows and **Clear all** manage the list; **+ Stretch** and **+ Linear** add a stage to set by hand.
-Arrow keys nudge the selected stage (Up / Down strength, Left / Right symmetry point; Shift for finer steps).
+Arrow keys nudge the selected stage (Up / Down strength, Left / Right target brightness; Shift for finer steps).
 
 - **Linear** (`L`): black and white points by touch. Click the sky and drag down to raise the black point; click a
   bright part and drag up to lower the white point. Its **BP** and **WP** handles show on the curve, with how much the
@@ -55,7 +55,7 @@ Arrow keys nudge the selected stage (Up / Down strength, Left / Right symmetry p
 ## The curve
 
 The image's histogram, the histogram after the stages, the overall curve and markers for the stages. Pointing at the
-image draws that brightness on the curve with what it becomes. Drag the selected stage's **SP**, **LP**, **HP** (or
+image draws that brightness on the curve with what it becomes. Drag the selected stage's **T**, **LP**, **HP** (or
 **BP**, **WP**) handles along the histogram. **Log** / **Linear** axis, zoom with the wheel or − / +, pan by dragging an
 empty spot, **All** for the whole range, **Auto** (or a double-click) to fit the data.
 

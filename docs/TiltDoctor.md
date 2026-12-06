@@ -1,7 +1,7 @@
 # Tilt Doctor
 
 Sensor tilt from the stars in your subs.
-Version 0.1.5 · Script ▸ FederAstro ▸ Tilt Doctor · Windows, macOS and Linux · Free
+Version 0.1.6 · Script ▸ FederAstro ▸ Tilt Doctor · Windows, macOS and Linux · Free
 
 ## What it does
 

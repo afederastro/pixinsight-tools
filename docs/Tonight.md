@@ -1,7 +1,7 @@
 # Tonight
 
 A quick look at your subs: live while you image, or as an after-action review of subs you already have.
-Version 0.1.1 · Process ▸ FederAstro ▸ Tonight · Windows (64-bit) and macOS (Apple silicon) · Free
+Version 0.1.2 · Process ▸ FederAstro ▸ Tonight · Windows (64-bit) and macOS (Apple silicon) · Free
 
 ![Tonight during a live night](https://federastro.com/images/Tonight-live.webp)
 
@@ -100,7 +100,7 @@ Tonight waits a little for a clearer one); a filter shows its newest sub alone u
 | Tilt | The newest sub's tilt (HFD, FWHM or Corner HFD), and every sub's corner spread. **Expand** opens the tilt details. |
 | Last sub \| Flagged | The newest sub's stars, star size and background against the night's usual values; or the list of flagged subs with **Mark the files...**. |
 | Subs from / Subs | Live: the folder, the automatic check, Start the night, Add new subs. Review: how many subs and from where, Add subs..., Add a folder.... Both: the work folder and its size. |
-| Footer | The status line, **Save stacks...**, **Open stacks**, **End the night** / **End the review**. |
+| Footer | The status line, **End the night** / **End the review**. |
 
 ## The preview
 
@@ -232,13 +232,6 @@ so choose *Later* first if you want those left as they are.
   **Mark the files...**, are marked as soon as it has finished, with the marking choices as they are then (ending the
   night or review is refused until then; an out-of-date list alone: press **Mark the files...** again then).
 
-## Saving and opening the stacks
-
-**Save stacks...** writes each filter's stack, linear and cropped to the area every sub covers, as
-`Tonight_<filter>.xisf` (`_2`, `_3`, ... when that name is taken: nothing is overwritten) in a folder you choose (not
-the subs folder or the work folder), with `FILTER` and `NCOMBINE` keywords. **Open stacks** opens them as image windows
-`Tonight_<filter>`. Remember they are quick-look stacks at the night's stacking size.
-
 ## Keys and mouse
 
 | Key or gesture | Does |
@@ -262,7 +255,6 @@ Space work in the Subs view; in the Stack view an arrow key opens the Subs view.
 | The flag list | `Tonight-flags-<date and time>.csv` in the subs folder (a review: the folder of the first chosen sub, or the one above it if that is a `Flagged` folder), only if you tick *Add to the night's list*. Tonight writes it again at each marking and never deletes it. |
 | While a header is written | `<name>.tonight-new<ext>` and `<name>.tonight-old<ext>` next to the sub for a moment (see above). Start the night and choosing review subs look for such files left by an interrupted marking in those folders (and their `Flagged` folders): with the original gone, the `.tonight-old` copy is renamed back (and an unfinished copy deleted); with the original there, an unfinished copy is deleted and an old copy is kept and reported. |
 | The work folder | `<system temporary folder>/Tonight/<subs folder name, or "review">-<yyyymmdd-hhmmss>` (with `-2`, `-3`, ... if that name is taken): the night's reference sub and a registered copy of every sub (one per channel for a color sub), 32-bit, about 6.5 MB per sub at 1/4 size for a 26-megapixel camera. Its path and size are shown on the window. **End the night** or **End the review**, closing Tonight's window during one, starting a new review or a live night over it on the start page, and changing the subs folder during a night delete Tonight's files there and the folder, after asking. Quitting PixInsight while a night or review is open removes it too. If PixInsight stops without quitting normally, the folder stays: delete it yourself (the `Tonight` folder in your system's temporary folder). |
-| Saved stacks | `Tonight_<filter>.xisf` in the folder you choose, when you press Save stacks. |
 | Settings | PixInsight's settings, through the standard PCL settings interface (module `Tonight`): the subs folder, the automatic check (on or off, interval), the stacking size, the palette and view (Palette, Hα, OIII, SII, stretch, Less green, view turn), the tilt method and tilt-details view, Leave flagged subs out, the marking ways and when, and the review choices (Inspect tilt, the last review folder). |
 | Palette Lab's settings | **Read only**, for its favorites and custom palettes. |
 
@@ -287,8 +279,8 @@ Install it through PixInsight's update system from the FederAstro signed update 
 `doc/tools/Tonight/`.
 
 To remove everything Tonight made: end the night or review (its work folder is deleted), delete the `Tonight` folder in
-your system's temporary folder if one is left, delete any `Tonight-flags-*.csv`, empty `Flagged` folders and saved
-stacks you no longer want, and clear the flags of any marked subs to put their files back.
+your system's temporary folder if one is left, delete any `Tonight-flags-*.csv` and empty `Flagged` folders you no
+longer want, and clear the flags of any marked subs to put their files back.
 
 Tonight is free for any use.
 
