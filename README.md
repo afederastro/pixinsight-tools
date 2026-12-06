@@ -11,7 +11,6 @@ updated through PixInsight's own update system from the signed FederAstro reposi
 | **Palette Lab** | Module | 0.8.1 | Windows (64-bit), macOS (Apple silicon) | Process ▸ FederAstro ▸ Palette Lab | [docs](docs/PaletteLab.md) |
 | **Mask Lab** | Module | 0.1.5 | Windows (64-bit), macOS (Apple silicon) | Process ▸ FederAstro ▸ Mask Lab | [docs](docs/MaskLab.md) |
 | **Touch Stretch** | Module | 0.1.2 | Windows (64-bit), macOS (Apple silicon) | Process ▸ FederAstro ▸ Touch Stretch | [docs](docs/TouchStretch.md) |
-| **Finderscope** | Module | 0.6.6 | Windows (64-bit), macOS (Apple silicon) | Process ▸ FederAstro ▸ Finderscope | [docs](docs/Finderscope.md) |
 | **Tonight** | Module | 0.1.1 | Windows (64-bit), macOS (Apple silicon) | Process ▸ FederAstro ▸ Tonight | [docs](docs/Tonight.md) |
 | **Acquisition Card** | Script | 0.2.1 | Windows, macOS, Linux | Script ▸ FederAstro ▸ Acquisition Card | [docs](docs/AcquisitionCard.md) |
 | **Tilt Doctor** | Script | 0.1.5 | Windows, macOS, Linux | Script ▸ FederAstro ▸ Tilt Doctor | [docs](docs/TiltDoctor.md) |
@@ -22,8 +21,6 @@ updated through PixInsight's own update system from the signed FederAstro reposi
 - **Mask Lab**: paint, select and refine masks at full resolution in a window of their own, then apply them to your image.
 - **Touch Stretch**: stretch an image by touching it: click a brightness and drag up to bring it out or down to hold
   it back, in a window of its own with a live full-resolution preview.
-- **Finderscope**: a dockable panel of icon tiles for every process and script you use, arranged on your own pages,
-  plus saved process settings you can apply with one click.
 - **Tonight**: a quick look at your subs, live while you image or as a review of subs you already have: stacks per
   filter with PixInsight's own StarAlignment and ImageIntegration, a palette preview, each sub's quality numbers and a
   tilt check, and flags for the subs you want to leave out.
@@ -64,8 +61,8 @@ For a security problem, please don't open a public issue: see [SECURITY.md](SECU
 - **Acquisition Card** and **Tilt Doctor** are freeware: free for any use, including commercial imaging work. Unchanged
   copies may be shared free of charge, but they may not be sold, and changed copies may not be distributed (full text
   in each tool's doc).
-- **Mask Lab**, **Touch Stretch**, **Finderscope** and **Tonight** are free to use. Palette Lab, Mask Lab,
-  Touch Stretch, Finderscope and Tonight are based on software
+- **Mask Lab**, **Touch Stretch** and **Tonight** are free to use. Palette Lab, Mask Lab,
+  Touch Stretch and Tonight are based on software
   from the PixInsight project, developed by Pleiades Astrophoto and its contributors (https://pixinsight.com/).
 
 ## Credits
